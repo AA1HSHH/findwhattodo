@@ -1,0 +1,7 @@
+interface:
+  display_name: "自我探索对话"
+  short_description: "Follow the user's language to guide step-by-step self-discovery"
+  default_prompt: "Use $self-discovery-chat. First introduce the self-discovery framework from 《如何找到想做的事》, then offer a starting menu from values, strengths, and interests, and continue the conversation in the user's language while following the method order defined in the skill."
+
+policy:
+  allow_implicit_invocation: true

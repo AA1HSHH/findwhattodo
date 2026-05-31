@@ -1,0 +1,4 @@
+.tmp_epub/
+*.log
+archives/*
+!archives/README.md
