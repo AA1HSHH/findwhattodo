@@ -14,7 +14,7 @@
 
 ### 仓库内容
 
-- `skills/gentle-self-discovery-chat/`
+- `skills/self-discovery-chat/`
   基于书中方法框架整理的 skill、补充问题与示例对话
 
 ### 参考说明
@@ -56,7 +56,7 @@ At the moment, the repository mainly includes a conversational skill for step-by
 
 ### Repository Contents
 
-- `skills/gentle-self-discovery-chat/`
+- `skills/self-discovery-chat/`
   A skill implementation, supporting prompts, and example dialogues based on the book's method framework
 
 ### Reference

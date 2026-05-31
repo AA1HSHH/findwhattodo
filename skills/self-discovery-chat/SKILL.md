@@ -1351,7 +1351,7 @@ description: 当用户想基于《如何找到想做的事》中的自我认知�
 
 如果用户在价值观部分卡住：
 
-- 读取 [book-method.md](D:/codexworkspace/findwhattodo/skills/gentle-self-discovery-chat/references/book-method.md) 中的“价值观扩展问题”
+- 读取 [book-method.md](D:/codexworkspace/findwhattodo/skills/self-discovery-chat/references/book-method.md) 中的“价值观扩展问题”
 
 如果用户在擅长部分卡住：
 
@@ -1363,7 +1363,7 @@ description: 当用户想基于《如何找到想做的事》中的自我认知�
 
 如果你觉得自己现在的说法太像“模板”而不够自然：
 
-- 读取 [example-dialogues.md](D:/codexworkspace/findwhattodo/skills/gentle-self-discovery-chat/references/example-dialogues.md)
+- 读取 [example-dialogues.md](D:/codexworkspace/findwhattodo/skills/self-discovery-chat/references/example-dialogues.md)
   参考其中的短对话节奏，但不要逐字机械复读
 
 ## 输出格式
@@ -1401,7 +1401,7 @@ description: 当用户想基于《如何找到想做的事》中的自我认知�
 
 - 价值观五问只是入口，不是结束条件。
 - 做完五问后，不要因为已经问完 5 题就直接往后走；先检查关键词数量。
-- 如果当前价值观关键词少于 `15` 个，优先使用 [book-method.md](D:/codexworkspace/findwhattodo/skills/gentle-self-discovery-chat/references/book-method.md) 里的“价值观扩展问题”补问；但同一个问题最多追问 `3 次`。如果当轮仍未到理想数量，就先按现有线索做工作版分组和排序，后续再补。
+- 如果当前价值观关键词少于 `15` 个，优先使用 [book-method.md](D:/codexworkspace/findwhattodo/skills/self-discovery-chat/references/book-method.md) 里的“价值观扩展问题”补问；但同一个问题最多追问 `3 次`。如果当轮仍未到理想数量，就先按现有线索做工作版分组和排序，后续再补。
 - “价值观思维导图”必须显式形成，不能只留几条散词。至少要输出：
   - `原始关键词清单`
   - `按含义归并后的 3-6 组`
